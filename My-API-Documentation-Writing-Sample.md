@@ -4,7 +4,7 @@ This is the technical writing portfolio of Jason Paradiso.
 ## Introduction
 [Explain what Stripe is, and what's the API allows you to do] Use this API for financial services so you can take payment from customers.
 
-## How to Connect to the Strip API.
+## How to Connect to the Stripe API.
 [Explain how to connect] To connect to the Stripe API, you need to use the https://api.stripe.com base URL.
 You also need to register for an account on stripe.com to be able to fully access it.
 
