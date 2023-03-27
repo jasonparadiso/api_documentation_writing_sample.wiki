@@ -84,6 +84,7 @@ Code `200 OK`
     ]
 }
 `
+Code `400` bad request.
 
 ### Parameters
 Parameter 1 - describe it - why do you use it, what does it do, what type is it, is it required or optional?
