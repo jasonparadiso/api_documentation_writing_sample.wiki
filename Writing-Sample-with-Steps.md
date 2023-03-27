@@ -56,6 +56,7 @@ When you use this request, you’ll get the balance information for a specific c
 
 You can only use a `GET` operation, using the `_{{baseUrl}}/v1/balance_` endpoint.
 
+### Responses
 Responses will return standard codes.
 
 Code `200 OK`
@@ -83,3 +84,6 @@ Code `200 OK`
     ]
 }
 `
+
+### Parameters
+Parameter 1 - describe it - why do you use it, what does it do, what type is it, is it required or optional?
