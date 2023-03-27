@@ -63,7 +63,7 @@ Code `200 OK`
 `{
     "object": "balance",
     "available": [
-        {
+       {
             "amount": 0,
             "currency": "cad",
             "source_types": {
