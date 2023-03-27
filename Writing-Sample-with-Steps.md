@@ -55,3 +55,31 @@ As a developer, using the Stripe API you can:
 When you use this request, you’ll get the balance information for a specific credit card to determine whether it can be charged or not.
 
 You can only use a `GET` operation, using the `_{{baseUrl}}/v1/balance_` endpoint.
+
+Responses will return standard codes.
+
+Code `200 OK`
+
+`{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "cad",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "cad",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}
+`
