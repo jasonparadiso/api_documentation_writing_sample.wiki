@@ -9,7 +9,8 @@ This is the technical writing portfolio of Jason Paradiso.
 You also need to register for an account on stripe.com to be able to fully access it.
 
 ## How to Authenticate to the Stripe API.
-[Explain to find the key, and where to put it.]
+[Explain where to find the key, and where to put it.]
+[Include a list of the types of authentication that are allowed with examples (https://stripe.com/docs/api/authentication is a good example)]
 
 To get the Stripe API key:
 1. Log into Stripe.
@@ -27,7 +28,7 @@ To get the Stripe API key:
 13. Click the ‘Save’ button to save the environment.
 14. In the upper right-hand corner is a dropdown containing a list of your environments.
 Select the environment that you just created.
-15. select the Collections tab.
+15. Select the Collections tab.
 16. Select the forked Stripe API (from Step 1).
 The Collections > Authorizations page appears.
 17. Ensure that Bearer Token is selected from the ‘Type’ dropdown.
