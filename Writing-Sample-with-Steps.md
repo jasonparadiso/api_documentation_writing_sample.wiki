@@ -50,3 +50,8 @@ As a developer, using the Stripe API you can:
 1. Check credit card balances
 2. Create charges
 3. Create different events
+
+### Balances
+When you use this request, you’ll get the balance information for a specific credit card to determine whether it can be charged or not.
+
+You can only use a GET operation, using the _{{baseUrl}}/v1/balance_ endpoint.
