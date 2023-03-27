@@ -18,4 +18,7 @@ You also need to register for an account on stripe.com to be able to fully acces
 ## Functionality
 [This is the fun part - explain what you can do with this particular API.]
 
-As a developer, using the Stripe API you can check credit card balances, create charges, work with customers, create different events and more.
+As a developer, using the Stripe API you can:
+1. Check credit card balances
+2. Create charges
+3. Create different events
