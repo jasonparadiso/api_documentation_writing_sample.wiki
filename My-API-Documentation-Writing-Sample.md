@@ -24,5 +24,10 @@ You also need to register for an account on stripe.com to be able to fully acces
 
 As a developer, using the Stripe API you can:
 1. [Use Case 1]
+a. [Description/Use Case]
+b. [Operator]
+c. [Endpoint]
+d. [Parameters]
+e. [Responses]
 2. [Use Case 2]
 3. [Use Case 3]
