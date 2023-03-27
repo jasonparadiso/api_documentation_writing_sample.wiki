@@ -2,7 +2,7 @@ This is the technical writing portfolio of Jason Paradiso.
 
 # Sample Stripe API Documentation
 ## Introduction
-[Explain what Stripe is, and what's the API allows you to do] 
+[Explain what Stripe is, and what the API allows you to do] 
 
 Use this API for financial services so you can take payment from customers.
 
